@@ -5,9 +5,16 @@
 
 ## Pages
 ### What I learned
+- Sass wasn't the hardest thing I learned but it is something I am still working to become more comforable with
 
 ### What I struggled with
+- The incorperation of SaSS and importing to avoid repition
+- I initially was going to use Sass in the project but reverted to using Bootstrap
 
 ### What I can improve
+- Scaling and positioning of div components
+- The overall file structure
+- Mainting a DRY project
+- Change from Bootstrap to SaSS/SCSS
 
 ## Presentation
