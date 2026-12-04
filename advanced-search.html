@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Search</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+        body {
+            background-color: #22242B;
+            color: white;
+            font-family: "Google Sans", sans-serif;
+        }
+
+        h2{
+            font-size: 28px;
+            font-weight: 400;
+        }
+
+        nav {
+            padding: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 28px;
+            font-weight: 400;
+        }
+
+        hr {
+            border: 1px solid #424242;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            margin-top: 20px;
+        }
+
+        legend {
+            font-size: 22px;
+            font-weight: 400;
+        }
+
+        fieldset {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            border: none;
+            outline: none;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        input[type=text] {
+            width: 90vw;
+            padding: 14px;
+            margin: 10px 0;
+            font-size: 16px;
+            border: 1px solid #dad8d8;
+            border-radius: 4px;
+            background-color: transparent;
+            color: white;
+        }
+
+        input[type=submit] {
+            padding: 14px 20px;
+            font-size: 14px;
+            border: none;
+            display: inline-flex;
+            align-items: end;
+            justify-content: center;
+            gap: 10px;
+            border-radius: 20px;
+            background-color: #176bef;
+            cursor: pointer;
+            color: white;
+        }
+
+        input[type=submit]:hover {
+            background-color: #4285F4;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <a href="index.html">Google</a>
+        </nav>
+        <hr>
+        <div class="container">
+            <header>
+                <h2>Advanced Search</h2>
+            </header>
+            <form action="https://www.google.com/search" method="GET">
+                <fieldset>
+                    <legend>Find Pages With</legend>
+                    <label for="all" id="all">All these words:</label>
+                    <input type="text" name="as_q">
+                    <label for="exact" id="exact">This exact word or phrase:</label>
+                    <input type="text" name="as_epq">
+                    <label for="any" id="any">Any of these words:</label>
+                    <input type="text" name="as_oq">
+                    <label for="none" id="none">None of these words:</label>
+                    <input type="text" name="as_eq">
+                </fieldset>
+
+                <input type="submit" value="Advanced Search">
+            </form>
+        </div>
+    </main>
+</body>
+</html>
